@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ring_bg"
+    android:fitsSystemWindows="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Top Badge (explicitly highlights multi-alarm state) -->
+    <TextView
+        android:id="@+id/tvRingBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_ring_badge"
+        android:letterSpacing="0.08"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="6dp"
+        android:textColor="@color/day_accent"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        tools:text="НЕСКОЛЬКО БУДИЛЬНИКОВ" />
+
+    <!-- Current Clock -->
+    <TextView
+        android:id="@+id/tvCurrentTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="sans-serif-light"
+        android:textColor="@color/ring_text_primary"
+        android:textSize="72sp"
+        tools:text="14:30" />
+
+    <TextView
+        android:id="@+id/tvCurrentDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/ring_text_secondary"
+        android:textSize="16sp"
+        tools:text="Пн, 14 декабря" />
+
+    <!-- Main Alarm Header (single title OR "Сработало будильников: N") -->
+    <TextView
+        android:id="@+id/tvRingTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:textColor="@color/ring_text_primary"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        tools:text="Сработало будильников: 2" />
+
+    <TextView
+        android:id="@+id/tvRingSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:textColor="@color/ring_text_secondary"
+        android:textSize="14sp"
+        tools:text="После «Отключить» новый отсчёт: 2 ч" />
+
+    <!-- Simultaneous Alarms List (shown when 2+ alarms ring at once) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRingingAlarms"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:layout_weight="1"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.2" />
+
+    <!-- Two Large Primary Buttons: Snooze & Dismiss -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSnooze"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:layout_marginBottom="14dp"
+        android:text="@string/action_snooze_all"
+        android:textColor="@color/ring_text_primary"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/ring_snooze_bg"
+        app:cornerRadius="24dp"
+        app:icon="@drawable/ic_snooze"
+        app:iconGravity="textStart"
+        app:iconPadding="10dp"
+        app:iconTint="@color/ring_text_primary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDismiss"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:text="@string/action_dismiss"
+        android:textColor="#FFFFFF"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/ring_dismiss_bg"
+        app:cornerRadius="26dp"
+        app:icon="@drawable/ic_dismiss"
+        app:iconGravity="textStart"
+        app:iconPadding="10dp"
+        app:iconTint="#FFFFFF" />
+
+</LinearLayout>

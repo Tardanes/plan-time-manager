@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0D111A</color>
+    <color name="bg_card">#161C2B</color>
+    <color name="bg_card_elevated">#1E263A</color>
+    <color name="stroke_subtle">#283248</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="brand_primary">#60A5FA</color>
+    <color name="brand_on_primary">#0B1220</color>
+
+    <color name="day_accent">#FBBF24</color>
+    <color name="day_card_bg">#2B2112</color>
+    <color name="day_chip_bg_active">#3B2B14</color>
+    <color name="day_chip_fg_active">#FCD34D</color>
+
+    <color name="sleep_accent">#818CF8</color>
+    <color name="sleep_card_bg">#1B1E38</color>
+    <color name="sleep_chip_bg_active">#252A4E</color>
+    <color name="sleep_chip_fg_active">#A5B4FC</color>
+
+    <color name="chip_bg_inactive">#1F2739</color>
+    <color name="chip_fg_inactive">#64748B</color>
+
+    <color name="status_ok">#4ADE80</color>
+    <color name="status_warning">#FBBF24</color>
+    <color name="status_ringing">#F87171</color>
+    <color name="warning_banner_bg">#332611</color>
+    <color name="ringing_banner_bg">#3B161B</color>
+</resources>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ритм</string>
+    <string name="app_subtitle">Интервальный будильник</string>
+    <string name="default_alarm_title">Циклический будильник</string>
+
+    <!-- Modes -->
+    <string name="mode_day">День</string>
+    <string name="mode_sleep">Сон</string>
+    <string name="mode_day_desc">Включить дневные</string>
+    <string name="mode_sleep_desc">Выключить на сон</string>
+    <string name="mode_day_count">Вкл. %1$d из %2$d</string>
+    <string name="mode_sleep_count">Активно: %1$d</string>
+
+    <!-- Alarm card -->
+    <string name="alarm_interval_badge">Каждые %1$s</string>
+    <string name="alarm_snooze_badge">Отложить %1$d мин</string>
+    <string name="status_ringing_now">Звонит сейчас</string>
+    <string name="status_disabled">Выключен</string>
+    <string name="status_enabled_pending">Ожидает планирования</string>
+    <string name="status_next_trigger">В %1$s · через %2$s</string>
+    <string name="status_snoozed_until">Отложен до %1$s · через %2$s</string>
+    <string name="chip_day_short">День</string>
+    <string name="chip_sleep_short">Сон</string>
+
+    <!-- Empty state & FAB -->
+    <string name="empty_title">Пока нет будильников</string>
+    <string name="empty_subtitle">Создайте интервальный цикл, например каждые 2 часа — вода, разминка или перерыв. Следующий отсчёт начнётся строго после нажатия «Отключить».</string>
+    <string name="fab_add_alarm">Новый цикл</string>
+
+    <!-- Banners -->
+    <string name="banner_permissions_missing_title">Нужна настройка разрешений</string>
+    <string name="banner_permissions_missing_body">Не выдано важных разрешений: %1$d. Нажмите для проверки.</string>
+    <string name="banner_ringing_single">Сейчас звонит: %1$s — открыть</string>
+    <string name="banner_ringing_multi">Сейчас звонит будильников: %1$d — открыть</string>
+
+    <!-- Editor -->
+    <string name="editor_title_new">Новый будильник</string>
+    <string name="editor_title_edit">Редактировать будильник</string>
+    <string name="editor_hint_title">Название (например, Выпить воды)</string>
+    <string name="editor_section_interval">Интервал повтора (ЧЧ:ММ)</string>
+    <string name="editor_hint_hours">Часы</string>
+    <string name="editor_hint_minutes">Минуты</string>
+    <string name="editor_section_snooze">Отложить на (минут)</string>
+    <string name="editor_hint_snooze">Минут</string>
+    <string name="editor_section_modes">Режимы «День» и «Сон»</string>
+    <string name="editor_include_day">Включать кнопкой «День»</string>
+    <string name="editor_include_sleep">Выключать кнопкой «Сон»</string>
+    <string name="editor_section_signal">Сигнал (канал будильника)</string>
+    <string name="editor_sound">Звук будильника</string>
+    <string name="editor_vibrate">Вибрация</string>
+    <string name="editor_ringtone">Мелодия</string>
+    <string name="editor_ringtone_default">Стандартный сигнал будильника</string>
+    <string name="editor_ringtone_picker_title">Выберите мелодию будильника</string>
+    <string name="editor_save">Сохранить</string>
+    <string name="editor_delete">Удалить</string>
+    <string name="preset_minutes">%1$d мин</string>
+    <string name="error_interval_too_short">Минимальный интервал — 1 минута</string>
+    <string name="error_interval_too_long">Максимальный интервал — 24 часа</string>
+
+    <!-- Ringing screen -->
+    <string name="ring_badge_single">ИНТЕРВАЛЬНЫЙ БУДИЛЬНИК</string>
+    <string name="ring_badge_snoozed">ПОВТОР ПОСЛЕ ОТЛОЖЕНИЯ</string>
+    <string name="ring_badge_multi">НЕСКОЛЬКО БУДИЛЬНИКОВ</string>
+    <string name="ring_multi_header">Сработало будильников: %1$d</string>
+    <string name="ring_multi_hint">Погасите или отложите все сразу либо каждый по отдельности</string>
+    <string name="ring_next_after_dismiss_hint">После «Отключить» новый отсчёт: %1$s</string>
+    <string name="ring_subtitle_interval">Интервал: %1$s</string>
+    <string name="ring_subtitle_snoozed">Отложенный · интервал %1$s</string>
+    <string name="ring_item_meta_regular">Интервал %1$s · отлож. %2$d мин</string>
+    <string name="ring_item_meta_snoozed">Отложен · интервал %1$s · %2$d мин</string>
+    <string name="action_dismiss">Отключить</string>
+    <string name="action_dismiss_all">Отключить все</string>
+    <string name="action_snooze_minutes">Отложить · %1$d мин</string>
+    <string name="action_snooze_all">Отложить все</string>
+    <string name="action_snooze_all_minutes">Отложить все · %1$d мин</string>
+    <string name="action_snooze_short">Отложить (%1$dм)</string>
+
+    <!-- Notifications -->
+    <string name="channel_alarm_ringing_name">Срабатывание будильника</string>
+    <string name="channel_alarm_ringing_desc">Полноэкранный и всплывающий сигнал активного будильника</string>
+    <string name="channel_alarm_missed_name">Пропущенные будильники</string>
+    <string name="channel_alarm_missed_desc">Уведомления о будильниках, остановленных по таймауту</string>
+    <string name="missed_alarm_title_single">Пропущенный будильник</string>
+    <string name="missed_alarm_title_multi">Пропущено будильников: %1$d</string>
+    <string name="missed_alarm_body">%1$s — сигнал остановлен по таймауту, следующий цикл запланирован.</string>
+
+    <!-- Widgets & Quick Settings Tiles -->
+    <string name="widget_day_label">День (включить будильники)</string>
+    <string name="widget_sleep_label">Сон (выключить будильники)</string>
+    <string name="widget_day_status">%1$d / %2$d вкл.</string>
+    <string name="widget_sleep_status_empty">Нет выбранных</string>
+    <string name="widget_sleep_status_off">Все выкл.</string>
+    <string name="widget_sleep_status_active">Вкл.: %1$d</string>
+    <string name="tile_subtitle_none">Нет будильников</string>
+
+    <string name="toast_day_enabled">День: включено будильников — %1$d</string>
+    <string name="toast_day_none_marked">Нет будильников с опцией «День»</string>
+    <string name="toast_day_already_active">Все дневные будильники уже включены</string>
+    <string name="toast_sleep_disabled">Сон: выключено будильников — %1$d</string>
+    <string name="toast_sleep_none_marked">Нет будильников с опцией «Сон»</string>
+    <string name="toast_sleep_already_off">Все будильники для сна уже выключены</string>
+
+    <!-- Diagnostics -->
+    <string name="diag_title">Надёжность и разрешения</string>
+    <string name="diag_overall_ok">Всё готово к надёжной работе в Doze и на экране блокировки</string>
+    <string name="diag_overall_good_battery_hint">Критические разрешения выданы. Рекомендуется снять ограничения батареи.</string>
+    <string name="diag_overall_action_needed">Требуется внимание: не выдано критических разрешений (%1$d)</string>
+    <string name="diag_status_granted">Разрешено</string>
+    <string name="diag_status_missing_critical">Отключено</string>
+    <string name="diag_status_recommended">Рекомендуется</string>
+    <string name="diag_btn_fix">Открыть настройки</string>
+
+    <string name="diag_exact_alarm_title">Точные будильники</string>
+    <string name="diag_exact_alarm_desc">Позволяет AlarmManager.setAlarmClock будить телефон точно в срок даже в глубоком сне (Doze).</string>
+    <string name="diag_fullscreen_title">Экран звонка поверх блокировки</string>
+    <string name="diag_fullscreen_desc">Необходимо на Android 14–17, чтобы будильник разворачивался на весь экран при выключенном экране.</string>
+    <string name="diag_notifications_title">Уведомления</string>
+    <string name="diag_notifications_desc">Показывает всплывающий баннер при разблокированном экране и удерживает сервис звонка.</string>
+    <string name="diag_battery_title">Без ограничений батареи</string>
+    <string name="diag_battery_desc">Снижает риск принудительной остановки сервиса агрессивным энергосбережением.</string>
+
+    <string name="diag_auto_timeout_title">Авто-отключение звонка</string>
+    <string name="diag_auto_timeout_desc">Через сколько минут бездействия сигнал автоматически выключится</string>
+    <string name="diag_test_section_title">Проверка на устройстве</string>
+    <string name="diag_test_desc">Запланирует тестовый сигнал через 5 секунд — можно сразу заблокировать экран и проверить срабатывание.</string>
+    <string name="diag_btn_test">Тестовый звонок (через 5 сек)</string>
+    <string name="diag_test_alarm_scheduled">Тестовый будильник прозвенит через 5 секунд</string>
+    <string name="test_alarm_title">Тестовый сигнал</string>
+    <string name="test_alarm_subtitle">Проверка канала будильника (STREAM_ALARM) и экрана блокировки</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_diagnostics">Диагностика разрешений</string>
+    <string name="cd_toggle_day">Включать кнопкой День</string>
+    <string name="cd_toggle_sleep">Выключать кнопкой Сон</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardBackgroundColor="@color/ring_card_bg"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvRingingItemTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/ring_text_primary"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                tools:text="Выпить воды" />
+
+            <TextView
+                android:id="@+id/tvRingingItemMeta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/ring_text_secondary"
+                android:textSize="12sp"
+                tools:text="Интервал 2 ч · отлож. 5 мин" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnItemSnooze"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_snooze_all"
+            android:padding="8dp"
+            android:src="@drawable/ic_snooze"
+            app:tint="@color/ring_text_primary" />
+
+        <ImageButton
+            android:id="@+id/btnItemDismiss"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginStart="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_dismiss"
+            android:padding="8dp"
+            android:src="@drawable/ic_dismiss"
+            app:tint="@color/ring_dismiss_bg" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

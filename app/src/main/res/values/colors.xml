@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F6F7FB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_elevated">#EEF1F8</color>
+    <color name="stroke_subtle">#E1E5EE</color>
+
+    <color name="text_primary">#141824</color>
+    <color name="text_secondary">#4E5668</color>
+    <color name="text_muted">#8790A3</color>
+
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+
+    <color name="day_accent">#D97706</color>
+    <color name="day_card_bg">#FFF7E6</color>
+    <color name="day_chip_bg_active">#FEF0C7</color>
+    <color name="day_chip_fg_active">#B45309</color>
+
+    <color name="sleep_accent">#4F46E5</color>
+    <color name="sleep_card_bg">#EEF2FF</color>
+    <color name="sleep_chip_bg_active">#E0E7FF</color>
+    <color name="sleep_chip_fg_active">#3730A3</color>
+
+    <color name="chip_bg_inactive">#EFF1F5</color>
+    <color name="chip_fg_inactive">#8790A3</color>
+
+    <color name="status_ok">#15803D</color>
+    <color name="status_warning">#D97706</color>
+    <color name="status_ringing">#DC2626</color>
+    <color name="warning_banner_bg">#FEF3C7</color>
+    <color name="ringing_banner_bg">#FEE2E2</color>
+
+    <!-- Ring screen (always high-contrast dark for night/lockscreen comfort) -->
+    <color name="ring_bg">#0B0F1A</color>
+    <color name="ring_card_bg">#161D2F</color>
+    <color name="ring_text_primary">#F8FAFC</color>
+    <color name="ring_text_secondary">#94A3B8</color>
+    <color name="ring_dismiss_bg">#EF4444</color>
+    <color name="ring_snooze_bg">#26324D</color>
+</resources>
